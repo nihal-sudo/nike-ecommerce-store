@@ -86,9 +86,7 @@ This project can be deployed to any static hosting service:
 npm run build
 ```
 # Homepage
-<img src ="">
-## Logo
-<img src="./images/logo.png" alt="Logo" width="150"/>
+<img src ="https://github.com/nihal-sudo/nike-ecommerce-store/blob/main/Screenshot%202026-08-25%20045441.png">
 
 ## Contributing
 
