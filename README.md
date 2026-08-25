@@ -85,6 +85,10 @@ This project can be deployed to any static hosting service:
 ```sh
 npm run build
 ```
+# Homepage
+<img src ="">
+## Logo
+<img src="./images/logo.png" alt="Logo" width="150"/>
 
 ## Contributing
 
